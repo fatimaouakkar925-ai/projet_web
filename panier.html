@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFC - Panier | Décoration Marocaine Contemporaine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="panier.css">
+</head>
+<body>
+     
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <div class="logo-placeholder">AFC</div>
+                </a>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="boutique.html" class="nav-link">Boutique</a>
+                <a href="apropos.html" class="nav-link">À propos</a>
+                <a href="panier.html" class="nav-link active">
+                    <i class="fas fa-shopping-cart"></i> Panier
+                </a>
+                <a href="contact.html" class="nav-link">Contactez-nous</a>
+            </div>
+
+            
+            <div class="nav-actions">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Rechercher...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="panier.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+
+           
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+   
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="close-menu" id="close-menu">&times;</span>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="index.html" class="mobile-nav-link">Accueil</a>
+            <a href="boutique.html" class="mobile-nav-link">Boutique</a>
+            <a href="apropos.html" class="mobile-nav-link">À propos</a>
+            <a href="panier.html" class="mobile-nav-link active">Panier</a>
+            <a href="contact.html" class="mobile-nav-link">Contactez-nous</a>
+        </div>
+    </div>
+
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <section class="cart-header">
+        <div class="container">
+            <div class="cart-header-content">
+                <h1><i class="fas fa-shopping-cart"></i> Mon Panier</h1>
+                <p>Vérifiez vos articles et procédez au paiement</p>
+                <div class="cart-steps">
+                    <div class="step active">
+                        <div class="step-number">1</div>
+                        <span>Panier</span>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <span>Livraison</span>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <span>Paiement</span>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <span>Confirmation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart-section">
+        <div class="container">
+            <div id="empty-cart-message" class="empty-cart-message" style="display: none;">
+                <div class="empty-cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h2>Votre panier est vide</h2>
+                <p>Il semble que vous n'avez pas encore ajouté d'articles à votre panier.</p>
+                <div class="empty-cart-actions">
+                    <a href="boutique.html" class="btn btn-primary">
+                        <i class="fas fa-store"></i> Découvrir la boutique
+                    </a>
+                    <a href="boutique.html?category=moderne" class="btn btn-secondary">
+                        <i class="fas fa-star"></i> Voir nos nouveautés
+                    </a>
+                </div>
+            </div>
+            <div class="cart-content" id="cart-content" style="display: none;">
+                <div class="cart-main">
+                    
+                    <div class="cart-items-header">
+                        <h2><i class="fas fa-box-open"></i> Votre sélection</h2>
+                        <div class="cart-header-actions">
+                            <button id="clear-cart-btn" class="btn-clear-cart">
+                                <i class="fas fa-trash"></i> Vider le panier
+                            </button>
+                            <a href="boutique.html" class="btn-continue-shopping">
+                                <i class="fas fa-plus-circle"></i> Ajouter d'autres articles
+                            </a>
+                        </div>
+                    </div>
+
+                    <div id="cart-items" class="cart-items">
+                       
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-header">
+                        <h2><i class="fas fa-file-invoice"></i> Récapitulatif</h2>
+                        <span class="items-count">(<span id="total-items">0</span> articles)</span>
+                    </div>
+
+                    
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Sous-total</span>
+                            <span id="subtotal">0.00 DH</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Frais de livraison</span>
+                            <span id="shipping">Calcul...</span>
+                        </div>
+                        <div class="summary-row promo-row" id="promo-row" style="display: none;">
+                            <span>Réduction</span>
+                            <span id="discount">-0.00 DH</span>
+                        </div>
+                        <div class="summary-row total">
+                            <strong>Total TTC</strong>
+                            <strong id="total">0.00 DH</strong>
+                        </div>
+                    </div>
+
+                    
+                    <div class="promo-code-section">
+                        <div class="promo-header">
+                            <i class="fas fa-ticket-alt"></i>
+                            <h4>Code promo</h4>
+                        </div>
+                        <div class="promo-input-group">
+                            <input type="text" id="promo-code" placeholder="Entrez votre code" maxlength="20">
+                            <button id="apply-promo" class="btn-apply-promo">Appliquer</button>
+                        </div>
+                        <div class="promo-hint">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Codes valides : <strong>AFC10</strong> (-10%) • <strong>AFCVIP</strong> (-15%)</span>
+                        </div>
+                    </div>
+
+                   
+                    <div class="shipping-options">
+                        <div class="shipping-header">
+                            <i class="fas fa-truck"></i>
+                            <h4>Options de livraison</h4>
+                        </div>
+                        <div class="shipping-option selected" data-shipping="standard">
+                            <div class="option-radio">
+                                <div class="radio-dot"></div>
+                            </div>
+                            <div class="option-info">
+                                <div class="option-title">
+                                    <h5>Livraison Standard</h5>
+                                    <span class="option-price">50 DH</span>
+                                </div>
+                                <p class="option-desc">5-9 jours ouvrés • Gratuite dès 200 DH</p>
+                            </div>
+                        </div>
+                        <div class="shipping-option" data-shipping="express">
+                            <div class="option-radio">
+                                <div class="radio-dot"></div>
+                            </div>
+                            <div class="option-info">
+                                <div class="option-title">
+                                    <h5>Livraison Express</h5>
+                                    <span class="option-price">100 DH</span>
+                                </div>
+                                <p class="option-desc">2-3 jours ouvrés • Prioritaire</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="cart-actions">
+                        <button id="checkout-btn" class="btn-checkout">
+                            <i class="fas fa-lock"></i> Procéder au paiement
+                        </button>
+                        <a href="boutique.html" class="btn-continue">
+                            <i class="fas fa-arrow-left"></i> Continuer mes achats
+                        </a>
+                    </div>
+
+                    <div class="security-info">
+                        <div class="security-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Paiement 100% sécurisé</span>
+                        </div>
+                        <div class="security-item">
+                            <i class="fas fa-undo"></i>
+                            <span>Retours sous 30 jours</span>
+                        </div>
+                        <div class="security-item">
+                            <i class="fas fa-headset"></i>
+                            <span>Support 7j/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AFC</h3>
+                    <p>Nous sommes des pionniers dans le monde de la décoration et de l'intérieur, offrant des solutions innovantes et belles pour transformer votre espace en une œuvre d'art.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="contact.html">Contactez-nous</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informations de Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue de l'Artisanat, Marrakech</p>
+                    <p><i class="fas fa-phone"></i> +212 5 24 12 34 56</p>
+                    <p><i class="fas fa-envelope"></i> contact@afc-decoration.com</p>
+                    <p><i class="fas fa-clock"></i> Lun-Sam: 9h-18h</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Méthodes de Paiement</h3>
+                    <p>Paiements sécurisés acceptés</p>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                        <i class="fab fa-cc-amazon-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AFC - Décoration Marocaine Contemporaine. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="panier.js"></script>
+</body>
+</html>

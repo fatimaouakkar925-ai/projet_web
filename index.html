@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFC Décoration - Page d'accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <div class="logo-placeholder">AFC</div>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="boutique.html" class="nav-link">Boutique</a>
+                <a href="apropos.html" class="nav-link active">À propos</a>
+                <a href="contact.html" class="nav-link">Contactez-nous</a>
+            </div>
+            <div class="nav-actions">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Rechercher...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="panier.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="close-menu" id="close-menu">&times;</span>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="index.html" class="mobile-nav-link">Accueil</a>
+            <a href="boutique.html" class="mobile-nav-link">Boutique</a>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Moderne</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="boutique.html?category=moderne&subcategory=vases">Vases minimalistes</a>
+                    <a href="boutique.html?category=moderne&subcategory=lampes">Lampes LED</a>
+                    <a href="boutique.html?category=moderne&subcategory=tableaux">Tableaux abstraits</a>
+                    <a href="boutique.html?category=moderne&subcategory=horloges">Horloges design</a>
+                    <a href="boutique.html?category=moderne&subcategory=miroirs">Miroirs contemporains</a>
+                </div>
+            </div>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Marocaine</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="boutique.html?category=marocain&subcategory=lanternes">Lanternes traditionnelles</a>
+                    <a href="boutique.html?category=marocain&subcategory=plateaux">Plateaux marocains</a>
+                    <a href="boutique.html?category=marocain&subcategory=tapis">Tapis berbères</a>
+                    <a href="boutique.html?category=marocain&subcategory=poufs">Poufs en cuir</a>
+                    <a href="boutique.html?category=marocain&subcategory=the">Plateaux à thé</a>
+                </div>
+            </div>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Mixte</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="boutique.html?category=mixte&subcategory=objets">Objets fusion</a>
+                    <a href="boutique.html?category=mixte&subcategory=textiles">Textiles ethniques</a>
+                    <a href="boutique.html?category=mixte&subcategory=luminaires">Luminaires hybrides</a>
+                    <a href="boutique.html?category=mixte&subcategory=sculptures">Sculptures mixtes</a>
+                    <a href="boutique.html?category=mixte&subcategory=accessoires">Accessoires uniques</a>
+                </div>
+            </div>
+            <a href="apropos.html" class="mobile-nav-link active">À propos</a>
+            <a href="contact.html" class="mobile-nav-link">Contactez-nous</a>
+        </div>
+    </div>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h2>Bienvenue dans le Monde du Décoration Élégante</h2>
+            <p>Découvrez les dernières tendances en décoration qui s'adaptent à tous les goûts et ajoutent une touche d'élégance à votre maison</p>
+             <a href="boutique.html" class="btn btn-primary">
+                <i class="fas fa-store"></i> Voir Boutique
+            </a>
+
+        </div>
+    </section>
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Catégories de Produits</h2>
+            <div class="categories-grid">
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://i.pinimg.com/1200x/e4/40/90/e44090ca95f07efdbabf6a7f6fdf57f5.jpg" alt="Décoration Marocaine">
+                    </div>
+                    <div class="category-info">
+                        <h3>Décoration Marocaine Élégante</h3>
+                        <p>Découvrez des pièces inspirées de l'art marocain, mêlant motifs traditionnels et couleurs chaleureuses pour apporter une atmosphère authentique et raffinée à votre intérieur.</p>
+                    </div>
+                </div>
+                
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://i.pinimg.com/736x/05/35/e1/0535e1b7b748b507717313e8954e4b44.jpg" alt="Décoration Moderne">
+                    </div>
+                    <div class="category-info">
+                        <h3>Décoration Moderne</h3>
+                        <p>Offrez à votre espace un style contemporain grâce à notre collection de décoration moderne, alliant simplicité, élégance et fonctionnalité pour sublimer chaque pièce.</p>
+                    </div>
+                </div>
+                
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://i.pinimg.com/1200x/ad/d8/87/add887361a5a85e80658cbd26becadfc.jpg" alt="Décoration de Luxe">
+                    </div>
+                    <div class="category-info">
+                        <h3>Décoration Marocaine </h3>
+                        <p>Ajoutez une touche de prestige à votre maison avec des créations marocaines raffinées : céramique, zellige et objets artisanaux sélectionnés pour leur beauté et leur finesse.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="content-section">
+        <div class="container">
+            <div class="content-block">
+                <div class="content-image">
+                    <img src="https://i.pinimg.com/1200x/9c/74/e6/9c74e6d6d416460f626e594eafa5de34.jpg" alt="Accessoires d'éclairage">
+                </div>
+                <div class="content-text">
+                    <h3>Accessoires d'Éclairage Innovants</h3>
+                    <p>Découvrez une large gamme de conceptions d'éclairage innovantes qui ajoutent une atmosphère de chaleur et d'élégance à votre espace. Nous proposons une variété de lustres, ampoules et éclairages muraux qui s'adaptent à tous les goûts.</p>
+                </div>
+            </div>
+            
+            <div class="content-block">
+                <div class="content-image">
+                    <img src="https://i.pinimg.com/1200x/9d/9a/e3/9d9ae311d61bd523b058a1997681a678.jpg" alt="Décoration Intérieure">
+                </div>
+                <div class="content-text">
+                    <h3>Décoration Intérieure Unique</h3>
+                    <p>Donnez à votre maison une personnalité unique avec notre collection distinctive de décoration intérieure. Des objets d'art aux coussins décoratifs, chaque pièce est soigneusement sélectionnée pour ajouter une touche de beauté et de distinction à votre espace.</p>
+                </div>
+            </div>
+            
+            <div class="content-block">
+                <div class="content-image">
+                    <img src="https://i.pinimg.com/1200x/99/35/07/9935075200c791e4ac10546761640667.jpg" alt="Décoration Extérieure">
+                </div>
+                <div class="content-text">
+                    <h3>Décoration Extérieure Exceptionnelle</h3>
+                    <p>Transformez votre espace extérieur en un havre de paix avec notre collection de décoration extérieure. Des meubles de jardin aux éclairages d'ambiance, nous proposons des solutions durables et esthétiques pour tous les espaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="collection-section">
+        <div class="container">
+            <h2 class="section-title">Collection 2026</h2>
+            <div class="collection-slider-container">
+                <div class="collection-slider swiper">
+                    <div class="swiper-wrapper">
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/1200x/ae/b2/5c/aeb25c563ad1db6a781d1588690b5d73.jpg" alt="Design de salon moderne">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/1200x/6f/28/f9/6f28f93e5690090e231ba54399ce7311.jpg" alt="Cuisine design">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/1200x/29/8e/2a/298e2a19bcc143893d02a4608a8d3100.jpg" alt="Chambre élégante">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/99/ea/f9/99eaf9d12d08cedacf83757bf80c2ab9.jpg" alt="Salle à manger">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/af/25/28/af25288337597c0f369b5a532f19e233.jpg" alt="Bureau design">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/1200x/b6/42/c0/b642c0c6f6dcd87d6a09090f364dcbf3.jpg" alt="Terrasse jardin">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/b4/a4/da/b4a4da05f45753ce088139463438cf25.jpg" alt="Salle de bain spa">
+                        </div>
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/5b/89/7f/5b897fb945dc0ba0e867ec4157eb3d7f.jpg" alt="Coin détente">
+                        </div>
+                        
+                        
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/41/b8/a0/41b8a0a2554e1faf2e6245961abd34bc.jpg" alt="Espace extérieur">
+                        </div>
+                        
+                       
+                        <div class="collection-slide swiper-slide">
+                            <div class="slide-border"></div>
+                            <img src="https://i.pinimg.com/736x/77/da/36/77da36815f350f2171b0d019ef971a3b.jpg" alt="Design minimaliste">
+                        </div>
+                    </div>
+                </div>
+                
+               
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="slide-counter">
+                        <span class="current-slide" id="currentSlide">1</span>
+                        <span>/</span>
+                        <span class="total-slides" id="totalSlides">10</span>
+                    </div>
+                    
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column animate-on-scroll fade-in-up">
+                    <h3>AFC</h3>
+                    <p>Nous sommes des pionniers dans le monde de la décoration et de l'intérieur, offrant des solutions innovantes et belles pour transformer votre espace en une œuvre d'art.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column animate-on-scroll fade-in-up" data-delay="200">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="contact.html">Contactez-nous</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column animate-on-scroll fade-in-up" data-delay="400">
+                    <h3>Informations de Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue de l'Artisanat, Marrakech</p>
+                    <p><i class="fas fa-phone"></i> +212 5 24 12 34 56</p>
+                    <p><i class="fas fa-envelope"></i> contact@afc-decoration.com</p>
+                    <p><i class="fas fa-clock"></i> Lun-Sam: 9h-18h</p>
+                </div>
+                <div class="footer-column animate-on-scroll fade-in-up" data-delay="600">
+                    <h3>Méthodes de Paiement</h3>
+                    <p>Paiements sécurisés acceptés</p>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                        <i class="fab fa-cc-amazon-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AFC - Décoration Marocaine Contemporaine. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+            
+            
+            const elementsToAnimate = document.querySelectorAll('.category-item, .content-block, .footer-column');
+            elementsToAnimate.forEach(el => {
+                observer.observe(el);
+            });
+            
+            
+            const mainSlider = new Swiper('.collection-slider', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                speed: 600,
+                grabCursor: true,
+                centeredSlides: true,
+                autoplay: {
+                    delay: 4000,
+                    disableOnInteraction: false,
+                },
+                navigation: {
+                    nextEl: '.next-btn',
+                    prevEl: '.prev-btn',
+                },
+                breakpoints: {
+                    640: {
+                        slidesPerView: 1.5,
+                        spaceBetween: 15,
+                    },
+                    768: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                    }
+                },
+                on: {
+                    init: function() {
+                        updateSliderInfo(this);
+                    },
+                    slideChange: function() {
+                        updateSliderInfo(this);
+                    }
+                }
+            });
+            
+            function updateSliderInfo(slider) {
+                const currentSlide = document.getElementById('currentSlide');
+                const totalSlides = document.getElementById('totalSlides');
+                const realIndex = slider.realIndex + 1;
+                const slidesCount = slider.slides.length - 2;
+            
+                currentSlide.textContent = realIndex;
+                totalSlides.textContent = slidesCount;
+            }
+            
+           
+            const collectionSection = document.querySelector('.collection-section');
+            
+            const sectionObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        
+                        if (entry.target.classList.contains('collection-section')) {
+                            if (!mainSlider.autoplay.running) {
+                                mainSlider.autoplay.start();
+                            }
+                        }
+                    } else {
+                       
+                        if (entry.target.classList.contains('collection-section')) {
+                            mainSlider.autoplay.stop();
+                        }
+                    }
+                });
+            }, { threshold: 0.3 });
+            
+            sectionObserver.observe(collectionSection);
+            
+            
+            document.querySelector('.search-icon').addEventListener('click', function() {
+                alert('Fonctionnalité de recherche à implémenter');
+            });
+           
+            document.querySelector('.cart-icon').addEventListener('click', function() {
+                alert('Panier d\'achat - 2 articles');
+            });
+            
+            
+            document.querySelector('.prev-btn').addEventListener('click', function() {
+                mainSlider.slidePrev();
+            });
+            
+            document.querySelector('.next-btn').addEventListener('click', function() {
+                mainSlider.slideNext();
+            });
+            
+            
+            if (window.innerWidth < 768) {
+                
+                console.log('Mode mobile détecté - Effet parallaxe désactivé');
+            }
+            
+            window.addEventListener('resize', function() {
+                if (window.innerWidth < 768) {
+                    console.log('Redimensionnement en mode mobile');
+                } else {
+                    console.log('Redimensionnement en mode desktop');
+                }
+                
+                mainSlider.update();
+            });
+            
+            const slides = document.querySelectorAll('.collection-slide');
+            slides.forEach(slide => {
+                slide.addEventListener('mouseenter', function() {
+                    if (window.innerWidth > 768) {
+                        mainSlider.autoplay.stop();
+                    }
+                });
+                
+                slide.addEventListener('mouseleave', function() {
+                    if (window.innerWidth > 768) {
+                        mainSlider.autoplay.start();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

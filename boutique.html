@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFC - Boutique | Décoration de Luxe</title>
+    <link rel="stylesheet" href="boutique.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <div class="logo-placeholder">AFC</div>
+                </a>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="boutique.html" class="nav-link active">Boutique</a>
+                <a href="apropos.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contactez-nous</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Rechercher...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="panier.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="close-menu" id="close-menu">&times;</span>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="index.html" class="mobile-nav-link">Accueil</a>
+            <a href="boutique.html" class="mobile-nav-link">Boutique</a>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Moderne</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="#" class="subcategory-filter" data-category="moderne" data-subcategory="vases">Vases minimalistes</a>
+                    <a href="#" class="subcategory-filter" data-category="moderne" data-subcategory="lampes">Lampes LED</a>
+                    <a href="#" class="subcategory-filter" data-category="moderne" data-subcategory="tableaux">Tableaux abstraits</a>
+                    <a href="#" class="subcategory-filter" data-category="moderne" data-subcategory="horloges">Horloges design</a>
+                    <a href="#" class="subcategory-filter" data-category="moderne" data-subcategory="miroirs">Miroirs contemporains</a>
+                </div>
+            </div>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Marocaine</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="#" class="subcategory-filter" data-category="marocain" data-subcategory="lanternes">Lanternes traditionnelles</a>
+                    <a href="#" class="subcategory-filter" data-category="marocain" data-subcategory="plateaux">Plateaux marocains</a>
+                    <a href="#" class="subcategory-filter" data-category="marocain" data-subcategory="tapis">Tapis berbères</a>
+                    <a href="#" class="subcategory-filter" data-category="marocain" data-subcategory="poufs">Poufs en cuir</a>
+                    <a href="#" class="subcategory-filter" data-category="marocain" data-subcategory="the">Plateaux à thé</a>
+                </div>
+            </div>
+            <div class="mobile-submenu">
+                <div class="mobile-submenu-header">
+                    <span>Décoration Mixte</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-submenu-content">
+                    <a href="#" class="subcategory-filter" data-category="mixte" data-subcategory="salon">Salon</a>
+                    <a href="#" class="subcategory-filter" data-category="mixte" data-subcategory="chambres">Chambres</a>
+                    <a href="#" class="subcategory-filter" data-category="mixte" data-subcategory="marocain-chic">Le marocain AFC & Chic</a>
+                    <a href="#" class="subcategory-filter" data-category="mixte" data-subcategory="accessoires">Décoration & Accessoires</a>
+                </div>
+            </div>
+            <a href="apropos.html" class="mobile-nav-link">À propos</a>
+            <a href="contact.html" class="mobile-nav-link">Contactez-nous</a>
+        </div>
+    </div>
+
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <section class="shop-header">
+        <div class="container">
+            <h1>Notre Boutique</h1>
+            <p>Découvrez notre collection exclusive d'objets de décoration soigneusement sélectionnés</p>
+        </div>
+    </section>
+
+    <section class="shop-filters">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">Tous les produits</button>
+                <button class="filter-tab" data-category="moderne">Décoration Moderne</button>
+                <button class="filter-tab" data-category="marocain">Décoration Marocaine</button>
+                <button class="filter-tab" data-category="mixte">Décoration Mixte</button>
+            </div>
+            
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="sort">Trier par :</label>
+                    <select id="sort">
+                        <option value="default">Par défaut</option>
+                        <option value="price-asc">Prix croissant</option>
+                        <option value="price-desc">Prix décroissant</option>
+                        <option value="name">Nom</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="subcategories">
+        <div class="container">
+            <div class="subcategory-section" data-category="moderne">
+                <h2>Décoration Moderne</h2>
+                <div class="subcategory-links">
+                    <a href="#" class="subcategory-link active" data-subcategory="all-moderne">Tous</a>
+                    <a href="#" class="subcategory-link" data-subcategory="vases">Vases minimalistes</a>
+                    <a href="#" class="subcategory-link" data-subcategory="lampes">Lampes LED</a>
+                    <a href="#" class="subcategory-link" data-subcategory="tableaux">Tableaux abstraits</a>
+                    <a href="#" class="subcategory-link" data-subcategory="horloges">Horloges design</a>
+                    <a href="#" class="subcategory-link" data-subcategory="miroirs">Miroirs contemporains</a>
+                </div>
+            </div>
+            
+            <div class="subcategory-section" data-category="marocain">
+                <h2>Décoration Marocaine</h2>
+                <div class="subcategory-links">
+                    <a href="#" class="subcategory-link active" data-subcategory="all-marocain">Tous</a>
+                    <a href="#" class="subcategory-link" data-subcategory="lanternes">Lanternes traditionnelles</a>
+                    <a href="#" class="subcategory-link" data-subcategory="plateaux">Plateaux marocains</a>
+                    <a href="#" class="subcategory-link" data-subcategory="tapis">Tapis berbères</a>
+                    <a href="#" class="subcategory-link" data-subcategory="poufs">Poufs en cuir</a>
+                    <a href="#" class="subcategory-link" data-subcategory="the">Plateaux à thé</a>
+                </div>
+            </div>
+            
+            <div class="subcategory-section" data-category="mixte">
+                <h2>Décoration Mixte</h2>
+                <div class="subcategory-links">
+                    <a href="#" class="subcategory-link active" data-subcategory="all-mixte">Tous</a>
+                    <a href="#" class="subcategory-link" data-subcategory="salon">Salon</a>
+                    <a href="#" class="subcategory-link" data-subcategory="chambres">Chambres</a>
+                    <a href="#" class="subcategory-link" data-subcategory="marocain-chic">Le marocain AFC & Chic</a>
+                    <a href="#" class="subcategory-link" data-subcategory="accessoires">Décoration & Accessoires</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+               
+            </div>
+            
+            <div class="load-more">
+                <button id="load-more-btn">Charger plus de produits</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="productPopup" class="product-popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-container">
+            <button class="popup-close">&times;</button>
+            <div class="popup-content">
+                <div class="popup-image-container">
+                    <img id="popupImage" src="" alt="Produit">
+                </div>
+                <div class="popup-info">
+                    <div class="product-header">
+                        <h2 id="popupTitle"></h2>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="review-count">(24 avis)</span>
+                        </div>
+                    </div>
+                    <p class="popup-category" id="popupCategory"></p>
+                    <p class="popup-description" id="popupDescription"></p>
+                    <div class="price-section">
+                        <p class="popup-price" id="popupPrice"></p>
+                        <span class="old-price" id="popupOldPrice"></span>
+                        <span class="discount-badge" id="popupDiscount"></span>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantité :</label>
+                        <div class="quantity-controls">
+                            <button class="quantity-minus">-</button>
+                            <input type="number" id="quantity" name="quantity" value="1" min="1" max="99">
+                            <button class="quantity-plus">+</button>
+                        </div>
+                        <span class="stock-info" id="popupStock">En stock</span>
+                    </div>
+                    
+                    <div class="popup-actions">
+                        <button class="btn-add-to-cart" id="popupAddToCart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                        <button class="btn-buy-now">
+                            <i class="fas fa-bolt"></i> Acheter maintenant
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="product-details">
+                        <h3><i class="fas fa-info-circle"></i> Détails du produit</h3>
+                        <ul>
+                            <li><strong>Matériaux :</strong> <span id="popupMaterials"></span></li>
+                            <li><strong>Dimensions :</strong> <span id="popupDimensions"></span></li>
+                            <li><strong>Poids :</strong> <span id="popupWeight"></span></li>
+                            <li><strong>Livraison :</strong> 5-9 jours ouvrés • Livraison offerte dès 200€</li>
+                            <li><strong>Origine :</strong> <span id="popupOrigin"></span></li>
+                            <li><strong>Garantie :</strong> 3 mois</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="shipping-info">
+                        <div class="shipping-item">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <strong>Livraison rapide</strong>
+                                <p>Recevez votre commande sous 5-9 jours</p>
+                            </div>
+                        </div>
+                        <div class="shipping-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>Paiement sécurisé</strong>
+                                <p>Transactions 100% sécurisées</p>
+                            </div>
+                        </div>
+                        <div class="shipping-item">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <strong>Retours faciles</strong>
+                                <p>30 jours pour changer d'avis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AFC</h3>
+                    <p>Nous sommes des pionniers dans le monde de la décoration et de l'intérieur, offrant des solutions innovantes et belles pour transformer votre espace en une œuvre d'art.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="contact.html">Contactez-nous</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informations de Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue de l'Artisanat, Marrakech</p>
+                    <p><i class="fas fa-phone"></i> +212 5 24 12 34 56</p>
+                    <p><i class="fas fa-envelope"></i> contact@afc-decoration.com</p>
+                    <p><i class="fas fa-clock"></i> Lun-Sam: 9h-18h</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Méthodes de Paiement</h3>
+                    <p>Paiements sécurisés acceptés</p>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                        <i class="fab fa-cc-amazon-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AFC - Décoration Marocaine Contemporaine. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="boutique.js"></script>
+</body>
+</html>
